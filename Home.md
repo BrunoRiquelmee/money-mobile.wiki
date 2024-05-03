@@ -1,0 +1,1 @@
+Aplicativo desenvolvido usando react native. Criada usando biblioteca do expo para emular o App. App feito para poder gerenciar melhor seus gastos/despesas, onde você vai poder listar e adicionar uma pequena descrição de com que foi gasto, tendo a mostra o valor total gasto.
